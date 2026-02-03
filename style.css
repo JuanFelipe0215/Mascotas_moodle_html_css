@@ -1,4 +1,3 @@
-
 :root {
     --bg: #0f172a;
     --card: #111c33;
@@ -154,6 +153,10 @@ img {
     margin: 0 auto;
     padding: 1.2rem 0 2rem;
     color: var(--muted);
+}
+
+.hidden {
+    display: none;
 }
 
 @media (max-width: 900px) {
